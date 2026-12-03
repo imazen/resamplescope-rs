@@ -89,9 +89,7 @@ fn dot_pattern_pixel_identical() {
     }
 
     if let Some((x, y, r, c)) = first_diff {
-        panic!(
-            "dot patterns differ at {diffs} pixels; first diff at ({x}, {y}): rust={r} c={c}"
-        );
+        panic!("dot patterns differ at {diffs} pixels; first diff at ({x}, {y}): rust={r} c={c}");
     }
 }
 
@@ -105,10 +103,7 @@ fn line_pattern_pixel_identical() {
     assert_eq!(rust_img.buf().len(), c_buf.len());
 
     for (i, (&r, &c)) in rust_img.buf().iter().zip(c_buf.iter()).enumerate() {
-        assert_eq!(
-            r, c,
-            "line pattern pixel {i}: rust={r} c={c}"
-        );
+        assert_eq!(r, c, "line pattern pixel {i}: rust={r} c={c}");
     }
 }
 
@@ -414,7 +409,5 @@ fn dot_analysis_perfect_resize_matches_c() {
         );
     }
 
-    println!(
-        "Lanczos3 dot analysis: {c_count} points, max weight err={max_weight_err:.2e}"
-    );
+    println!("Lanczos3 dot analysis: {c_count} points, max weight err={max_weight_err:.2e}");
 }
