@@ -70,7 +70,10 @@ fn write_visual_output() {
     };
 
     // Write test patterns.
-    write_gray_png(&out.join("dot_pattern.png"), &resamplescope::generate_dot_pattern());
+    write_gray_png(
+        &out.join("dot_pattern.png"),
+        &resamplescope::generate_dot_pattern(),
+    );
     write_gray_png(
         &out.join("line_pattern.png"),
         &resamplescope::generate_line_pattern(),
