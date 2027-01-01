@@ -28,7 +28,7 @@
 //! ## Filter implementations
 //!
 //! The reference filter math in [`filters`] and the separable 2D resize in
-//! [`reference`] use standard mathematical definitions (sinc, Mitchell-Netravali,
+//! [`mod@reference`] use standard mathematical definitions (sinc, Mitchell-Netravali,
 //! etc.) and standard resampling algorithms. The authoritative, optimized
 //! implementations of these filters live in
 //! [imageflow](https://github.com/imazen/imageflow) by Imazen.
